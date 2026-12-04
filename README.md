@@ -36,7 +36,7 @@ Total: **3,282** lines of code across **17** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,360 · **Forks**: 56 · **Open issues**: 46 · **Contributors**: 13
+- **Stars**: 2,363 · **Forks**: 56 · **Open issues**: 46 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **3,282** lines of code across **17** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 0 | 0 | 2 | 0 | 4 |
-| last60d | 2026-10-03 | 1 | 2 | 0 | 4 | 0 | 8 |
-| 90d | 2026-09-03 | 1 | 2 | 0 | 5 | 0 | 8 |
-| last180d | 2026-06-05 | 3 | 4 | 0 | 8 | 0 | 17 |
-| 360d | 2025-12-07 | 3 | 7 | 0 | 17 | 0 | 22 |
-| last720d | 2024-12-12 | 11 | 16 | 0 | 46 | 0 | 122 |
+| 30d | 2026-11-04 | 1 | 0 | 0 | 2 | 0 | 4 |
+| last60d | 2026-10-05 | 1 | 2 | 0 | 3 | 0 | 8 |
+| 90d | 2026-09-05 | 1 | 2 | 0 | 5 | 0 | 8 |
+| last180d | 2026-06-07 | 3 | 4 | 0 | 8 | 0 | 17 |
+| 360d | 2025-12-09 | 3 | 7 | 0 | 17 | 0 | 22 |
+| last720d | 2024-12-14 | 11 | 16 | 0 | 46 | 0 | 122 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for landrun lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:50:26Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:26:44Z._
