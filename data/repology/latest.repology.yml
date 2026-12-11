@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: landrun
+  visiblename: landrun
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
 - repo: altsisyphus
   srcname: landrun
   binnames:
@@ -95,13 +102,6 @@
     - simon@josefsson.org
   categories:
     - misc
-- repo: homebrew
-  srcname: landrun
-  visiblename: landrun
-  version: 0.2.0
-  origversion: null
-  status: newest
-  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
 - repo: kali_rolling
   subrepo: main
   srcname: landrun
@@ -196,9 +196,9 @@
     - landrun
     - golang-github-zouuup-landrun-dev
   visiblename: landrun
-  version: 0.1.17
-  origversion: 0.1.17-1
-  status: outdated
+  version: 0.2.0
+  origversion: 0.2.0-2
+  status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
     - simon@josefsson.org
