@@ -14,14 +14,14 @@ x install landrun
 
 ## Code insight
 
-Total: **3,282** lines of code across **17** files in the top 5 languages.
+Total: **3,445** lines of code across **17** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,736 | 191 | 281 | 11 |
-| Sh | 541 | 63 | 137 | 1 |
+| Go | 2,890 | 209 | 295 | 11 |
+| Sh | 550 | 63 | 138 | 1 |
 | C | 5 | 0 | 0 | 3 |
-| Markdown | 0 | 385 | 165 | 2 |
+| Markdown | 0 | 408 | 173 | 2 |
 
 ## Source
 
@@ -31,27 +31,27 @@ Total: **3,282** lines of code across **17** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.0` (2026-11-21)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 2,372 · **Forks**: 61 · **Open issues**: 47 · **Contributors**: 13
+- **Stars**: 2,375 · **Forks**: 61 · **Open issues**: 47 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 16 · **Open PRs**: 1 · **Closed issues**: 46 · **Open issues**: 1 · **Commits**: 122
+- **Releases**: 11 · **Merged PRs**: 18 · **Open PRs**: 0 · **Closed issues**: 47 · **Open issues**: 0 · **Commits**: 127
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-24 | 1 | 0 | 1 | 2 | 1 | 4 |
-| 90d | 2026-09-24 | 1 | 2 | 1 | 4 | 1 | 8 |
-| last180d | 2026-06-26 | 3 | 4 | 1 | 7 | 1 | 17 |
-| 360d | 2025-12-28 | 3 | 7 | 1 | 16 | 1 | 22 |
-| last720d | 2025-01-02 | 11 | 16 | 1 | 46 | 1 | 122 |
+| 30d | 2026-11-24 | 0 | 2 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-25 | 1 | 2 | 0 | 3 | 0 | 7 |
+| 90d | 2026-09-25 | 1 | 4 | 0 | 5 | 0 | 11 |
+| last180d | 2026-06-27 | 3 | 6 | 0 | 8 | 0 | 20 |
+| 360d | 2025-12-29 | 3 | 9 | 0 | 17 | 0 | 25 |
+| last720d | 2025-01-03 | 11 | 18 | 0 | 47 | 0 | 127 |
 
 ## Release assets
 
@@ -68,6 +68,18 @@ Total: **3,282** lines of code across **17** files in the top 5 languages.
 | [landrun-linux-s390x](https://github.com/Zouuup/landrun/releases/download/v0.2.0/landrun-linux-s390x) | 6.2 MiB | `other` |
 | [SHA256SUMS](https://github.com/Zouuup/landrun/releases/download/v0.2.0/SHA256SUMS) | 782 B | `other` |
 
+## Distribution status
+
+Reported by **26** distros on [repology.org](https://repology.org/project/landrun). **14** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.2.0` | ✅ latest |
+| Debian 14 | `0.2.0` | ✅ latest |
+| Ubuntu 26.04 LTS | `0.1.15` | ⚠️ outdated |
+| Homebrew | `0.2.0` | ✅ latest |
+| Nix unstable | `0.2.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for landrun lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `landrun` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +89,4 @@ Install metadata for landrun lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:37:18Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:06:06Z._
