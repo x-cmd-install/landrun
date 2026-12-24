@@ -1,10 +1,25 @@
-- repo: homebrew
-  srcname: landrun
-  visiblename: landrun
+- repo: stalix
+  srcname: bin/land/run
+  binname: bin/land/run
+  visiblename: bin/land/run
   version: 0.2.0
   origversion: null
   status: newest
-  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/land/run
+  binname: bin/land/run
+  visiblename: bin/land/run
+  version: 0.2.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: altsisyphus
   srcname: landrun
   binnames:
@@ -25,12 +40,12 @@
   srcname: landrun
   binname: landrun
   visiblename: landrun
-  version: 0.1.15
-  origversion: 0.1.15-1
-  status: outdated
+  version: 0.2.0
+  origversion: 0.2.0-1
+  status: newest
   summary: Run any Linux process in a secure, unprivileged sandbox using Landlock LSM
   maintainers:
-    - vcalv@aur
+    - mutantmonkey@aur
   licenses:
     - MIT
 - repo: aur
@@ -102,6 +117,13 @@
     - simon@josefsson.org
   categories:
     - misc
+- repo: homebrew
+  srcname: landrun
+  visiblename: landrun
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
 - repo: kali_rolling
   subrepo: main
   srcname: landrun
@@ -214,28 +236,6 @@
     - ricardsonwilliams+slackbuild@gmail.com
   categories:
     - network
-- repo: stalix
-  srcname: bin/land/run
-  binname: bin/land/run
-  visiblename: bin/land/run
-  version: 0.2.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/land/run
-  binname: bin/land/run
-  visiblename: bin/land/run
-  version: 0.2.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: landrun
@@ -288,21 +288,6 @@
     - landrun
     - golang-github-zouuup-landrun-dev
   visiblename: landrun
-  version: 0.1.17
-  origversion: 0.1.17-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - simon@josefsson.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: landrun
-  binnames:
-    - landrun
-    - golang-github-zouuup-landrun-dev
-  visiblename: landrun
   version: 0.2.0
   origversion: 0.2.0-2
   status: newest
@@ -311,3 +296,39 @@
     - simon@josefsson.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: landrun
+  binname: landrun
+  visiblename: landrun
+  version: 0.2.0
+  origversion: 0.2.0-1
+  status: newest
+  summary: Run any Linux process in a secure, unprivileged sandbox using Landlock LSM
+  maintainers:
+    - mutantmonkey@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: landrun-bin
+  binname: landrun-bin
+  visiblename: landrun-bin
+  version: 0.2.0
+  origversion: 0.2.0-1
+  status: newest
+  summary: Run any Linux process in a secure, unprivileged sandbox using Landlock LSM
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: landrun-git
+  binname: landrun-git
+  visiblename: landrun-git
+  version: v0.1.11.r5.e9ef54c
+  origversion: v0.1.11.r5.e9ef54c-1
+  status: rolling
+  summary: Run any Linux process in a secure, unprivileged sandbox using Landlock LSM
+  maintainers:
+    - juxuanu@aur
+  licenses:
+    - MIT
