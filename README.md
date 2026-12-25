@@ -36,7 +36,7 @@ Total: **3,445** lines of code across **17** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,375 · **Forks**: 61 · **Open issues**: 47 · **Contributors**: 14
+- **Stars**: 2,376 · **Forks**: 61 · **Open issues**: 47 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **3,445** lines of code across **17** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-25 | 1 | 2 | 0 | 3 | 0 | 7 |
-| 90d | 2026-09-25 | 1 | 4 | 0 | 5 | 0 | 11 |
-| last180d | 2026-06-27 | 3 | 6 | 0 | 8 | 0 | 20 |
-| 360d | 2025-12-29 | 3 | 9 | 0 | 17 | 0 | 25 |
-| last720d | 2025-01-03 | 11 | 18 | 0 | 47 | 0 | 127 |
+| 30d | 2026-11-25 | 0 | 2 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-26 | 1 | 2 | 0 | 3 | 0 | 7 |
+| 90d | 2026-09-26 | 1 | 4 | 0 | 5 | 0 | 11 |
+| last180d | 2026-06-28 | 3 | 6 | 0 | 8 | 0 | 20 |
+| 360d | 2025-12-30 | 3 | 9 | 0 | 17 | 0 | 25 |
+| last720d | 2025-01-04 | 11 | 18 | 0 | 47 | 0 | 127 |
 
 ## Release assets
 
@@ -68,18 +68,6 @@ Total: **3,445** lines of code across **17** files in the top 5 languages.
 | [landrun-linux-s390x](https://github.com/Zouuup/landrun/releases/download/v0.2.0/landrun-linux-s390x) | 6.2 MiB | `other` |
 | [SHA256SUMS](https://github.com/Zouuup/landrun/releases/download/v0.2.0/SHA256SUMS) | 782 B | `other` |
 
-## Distribution status
-
-Reported by **26** distros on [repology.org](https://repology.org/project/landrun). **14** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.2.0` | ✅ latest |
-| Debian 14 | `0.2.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.1.15` | ⚠️ outdated |
-| Homebrew | `0.2.0` | ✅ latest |
-| Nix unstable | `0.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for landrun lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `landrun` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +77,4 @@ Install metadata for landrun lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:06:06Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:23:24Z._
