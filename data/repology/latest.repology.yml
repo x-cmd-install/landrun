@@ -1,25 +1,48 @@
-- repo: stalix
-  srcname: bin/land/run
-  binname: bin/land/run
-  visiblename: bin/land/run
-  version: 0.2.0
-  origversion: null
-  status: newest
+- repo: vaur
+  srcname: landrun-git
+  binname: landrun-git
+  visiblename: landrun-git
+  version: v0.1.11.r5.e9ef54c
+  origversion: v0.1.11.r5.e9ef54c-1
+  status: rolling
+  summary: Run any Linux process in a secure, unprivileged sandbox using Landlock LSM
   maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/land/run
-  binname: bin/land/run
-  visiblename: bin/land/run
-  version: 0.2.0
+    - juxuanu@aur
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: landrun
+  visiblename: landrun
+  version: 0.1.15
   origversion: null
-  status: newest
+  status: outdated
+  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
   maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
+    - arne.keller@posteo.de
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_25_11
+  srcname: landrun
+  visiblename: landrun
+  version: 0.1.15
+  origversion: null
+  status: outdated
+  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
+  maintainers:
+    - arne.keller@posteo.de
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_26_05
+  srcname: landrun
+  visiblename: landrun
+  version: 0.1.15
+  origversion: null
+  status: outdated
+  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
+  maintainers:
+    - arne.keller@posteo.de
+  licenses:
+    - GPL-2.0-only
 - repo: altsisyphus
   srcname: landrun
   binnames:
@@ -139,39 +162,6 @@
     - simon@josefsson.org
   categories:
     - misc
-- repo: nix_stable_25_05
-  srcname: landrun
-  visiblename: landrun
-  version: 0.1.15
-  origversion: null
-  status: outdated
-  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
-  maintainers:
-    - arne.keller@posteo.de
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_11
-  srcname: landrun
-  visiblename: landrun
-  version: 0.1.15
-  origversion: null
-  status: outdated
-  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
-  maintainers:
-    - arne.keller@posteo.de
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_26_05
-  srcname: landrun
-  visiblename: landrun
-  version: 0.1.15
-  origversion: null
-  status: outdated
-  summary: Lightweight, secure sandbox for running Linux processes using Landlock LSM
-  maintainers:
-    - arne.keller@posteo.de
-  licenses:
-    - GPL-2.0-only
 - repo: nix_stable_26_11
   srcname: landrun
   visiblename: landrun
@@ -200,17 +190,15 @@
   srcname: landrun
   binnames:
     - landrun
-    - landrun-debuginfo
-    - landrun-debugsource
   visiblename: landrun
-  version: 0.1.14
-  origversion: 0.1.14-3.30
-  status: outdated
+  version: 0.2.0
+  origversion: 0.2.0-2.1
+  status: newest
   summary: A sandbox for running Linux processes using Landlock
   licenses:
-    - MIT
+    - BSD-3-Clause AND MIT
   categories:
-    - Productivity/Networking/Other
+    - Productivity/Security
 - repo: raspbian_testing
   subrepo: main
   srcname: landrun
@@ -236,6 +224,28 @@
     - ricardsonwilliams+slackbuild@gmail.com
   categories:
     - network
+- repo: stalix
+  srcname: bin/land/run
+  binname: bin/land/run
+  visiblename: bin/land/run
+  version: 0.2.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/land/run
+  binname: bin/land/run
+  visiblename: bin/land/run
+  version: 0.2.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: landrun
@@ -318,17 +328,5 @@
   summary: Run any Linux process in a secure, unprivileged sandbox using Landlock LSM
   maintainers:
     - dominiquini@aur
-  licenses:
-    - MIT
-- repo: vaur
-  srcname: landrun-git
-  binname: landrun-git
-  visiblename: landrun-git
-  version: v0.1.11.r5.e9ef54c
-  origversion: v0.1.11.r5.e9ef54c-1
-  status: rolling
-  summary: Run any Linux process in a secure, unprivileged sandbox using Landlock LSM
-  maintainers:
-    - juxuanu@aur
   licenses:
     - MIT
